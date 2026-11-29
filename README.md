@@ -107,6 +107,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [ShotRig Video to Prompt](https://shotrig.com/video-to-prompt) - Deconstructs video clips (synchronized audio + visuals) into an [open MIT 8D JSON schema](https://github.com/geegl/shotrig-cinema-ir) and compiles syntax-native prompts for 12 AI video models (Veo 3.1, Sora 2, Kling, Seedance, Wan 3.0, MiniMax H3, MAGI 2, Vidu, Grok, Runway).
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
