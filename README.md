@@ -107,6 +107,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [Shotline](https://naicongh.gumroad.com/l/shotline) — Offline browser planner for timed AI video shot lists, character and wardrobe continuity, and JSON/CSV/Markdown prompt export.
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
