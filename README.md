@@ -107,6 +107,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [MAGI-2 Prompt Director](https://github.com/NovaFrameLabs/magi-2-prompt-director) — Open-source 6-part cinema, lip-sync & Foley prompt builder for Sand AI MAGI-2 ([Live Web Tool](https://magi2online.com/magi-2-prompt-generator) · [Hugging Face Space](https://huggingface.co/spaces/NovaFrameLabs/magi-2-prompt-director))
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
