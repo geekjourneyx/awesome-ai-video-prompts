@@ -109,6 +109,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Online Tools
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
+- [HappyWan Prompt Guide & 184-Prompt Dataset](https://happywan4.video/happywan-prompts) — 24 copy-ready Wan 4.0 long-take (15–45s), 21:9 cinema, and Last-Frame-Only prompts with native dialogue/SFX cues, backed by an open CC-BY-4.0 [184-prompt Hugging Face dataset](https://huggingface.co/datasets/apimodels/happywan-prompts).
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
