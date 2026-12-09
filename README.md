@@ -107,6 +107,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [VibeAha AI Studio](https://vibeaha.com/) — Browser-native AI video & photo editing prompt workflows ([MIT CLI & Presets](https://github.com/tengbot/vibeaha-ai-studio))
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
