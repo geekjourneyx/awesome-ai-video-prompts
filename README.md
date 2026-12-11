@@ -109,6 +109,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Online Tools
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
+- [Veo Shot Composer](https://cameramovementprompt.com/) - Free Veo 3 camera movement prompt generator: pick a move (dolly, orbit, tracking, crane), get a natural-language prompt, JSON prompt or shot list.
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
