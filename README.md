@@ -107,6 +107,8 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [VideoBase Image-to-Video Motion Prompt Guide](https://videobase.app/image-to-video-prompt-guide) - Free camera movement, lens physics, and first-to-last frame prompt builder for Veo, Kling, Wan, and Seedance
+- [VideoBase AI Video Prompt Generator](https://videobase.app/tools/ai-video-prompt-generator) - Free zero-login structured prompt generator for text-to-video and image-to-video workflows
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
