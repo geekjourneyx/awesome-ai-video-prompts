@@ -99,6 +99,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Tutorials
 - [Beginner's Guide](docs/guides/beginner-guide.md)
 - [Advanced Techniques](docs/guides/advanced-techniques.md)
+- [Wan 2.2 Prompt Guide (2,000-Test Benchmark)](https://wan27.org/blog/wan-2-2-prompt-guide)
 
 ### Community Resources
 - [Discussion Forum](https://github.com/geekjourney/awesome-ai-video-prompts/discussions)
@@ -109,6 +110,8 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Online Tools
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
+- [Wan 2.2 Free Online Video Generator](https://wan27.org/wan2-2-free) - Free browser-based Wan 2.2 T2V/I2V/Animate sandbox
+- [Motion Blur Video & Photo Tool](https://wan27.org/motion-blur) - Free local-browser motion blur editor for smoothing AI video clips
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
