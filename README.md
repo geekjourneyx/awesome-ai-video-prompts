@@ -109,6 +109,8 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Online Tools
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
+- [Higgsfield KR AI Prompt Gallery](https://higgsfield.co.kr/prompts) - Curated Seedance 2.5, Nano Banana, and GPT Image prompts with Korean/English examples
+- [Korean AI Video Prompts Guide](https://github.com/chesterred/korean-ai-video-prompts) - Open-source Korean camera motion control cheat sheet and templates for Seedance 2.5 & Kling 4.0
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
