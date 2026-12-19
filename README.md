@@ -101,6 +101,8 @@ AI video prompts are text instructions used to guide AI models in generating hig
 - [Advanced Techniques](docs/guides/advanced-techniques.md)
 
 ### Community Resources
+
+- **[Seedance 2.6 & 2.6 Flash Open Prompt Dataset](https://github.com/apimodels/seedance-2-6-prompts)** - 40 verified independent creator prompts (JSONL/JSON, MIT) covering Native 4K, 1080p Flash, ±0.6s multi-shot timing, verbatim prompt dissections, and failure-to-fix workarounds.
 - [Discussion Forum](https://github.com/geekjourney/awesome-ai-video-prompts/discussions)
 - [Case Sharing](https://github.com/geekjourney/awesome-ai-video-prompts/issues)
 
