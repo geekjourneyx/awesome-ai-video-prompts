@@ -109,6 +109,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Online Tools
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
+- [Everygen Prompt Library](https://everygen.ai/prompt-library) - Tested prompts for video and image models (Seedance, Kling, Nano Banana, GPT Image), each shown with the output it made
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
