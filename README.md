@@ -75,6 +75,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 - [Runway ML Guide](docs/guides/runway-guide.md)
 - [Pika Labs Guide](docs/guides/pika-guide.md)
 - [Kling AI Guide](docs/guides/kling-guide.md)
+- [MakeAIVideo.ai](https://makeaivideo.ai/) - AI video generator for turning prompts and scripts into short-form and marketing videos.
 
 ## 🔊 Audio & Visual Sync
 
@@ -89,7 +90,6 @@ AI video prompts are text instructions used to guide AI models in generating hig
 - [Success Story Analysis](docs/cases/success-stories.md)
 - [Troubleshooting Guide](docs/cases/troubleshooting.md)
 - [Optimization Strategies](docs/cases/optimization-strategies.md)
-- **[MakeAIVideo.ai](https://makeaivideo.ai/)** - AI video generator for turning text prompts and scripts into short-form and marketing videos.
 
 ### Workflows
 - [Creative Process Guide](docs/templates/workflow.md)
