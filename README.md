@@ -75,6 +75,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 - [Runway ML Guide](docs/guides/runway-guide.md)
 - [Pika Labs Guide](docs/guides/pika-guide.md)
 - [Kling AI Guide](docs/guides/kling-guide.md)
+- **[NeoUGC](https://neougc.com/)** - Multi-model native-audio AI UGC video ad studio spanning 15 video models (MiniMax H3, Google Omni, Veo 3.1, Kling 3.0, Seedance 2.5, Meta Muse 2.0) with shot-by-shot reference remakes and 9 free browser-local video utilities.
 
 ## 🔊 Audio & Visual Sync
 
