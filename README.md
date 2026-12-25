@@ -107,8 +107,10 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
-- [Prompt Optimizer](https://example.com/prompt-optimizer)
-- [Video Quality Checker](https://example.com/quality-checker)
+- [AIVD Video to Prompt](https://aivd.ai/video-to-prompt) - Free no-login tool to reverse-engineer structured motion, camera, and lighting prompts from reference clips.
+- [AIVD Image to Prompt](https://aivd.ai/image-to-prompt) - Free no-login image-to-prompt extractor tuned for Seedance 2.6, Kling 4.5, and Veo 3.1.
+- [AIVD Video Frame Extractor](https://aivd.ai/video-frame-extractor) - Extract exact first/last keyframes in the browser for multi-shot AI video chaining.
+- [AIVD AI Video Cost Calculator](https://aivd.ai/video-cost-calculator) - Live per-second credit and USD cost calculator comparing Seedance 2.6, Kling 4.5, Veo 3.1, HappyWan, and Wan 3.0.
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
