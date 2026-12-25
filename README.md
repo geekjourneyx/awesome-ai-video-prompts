@@ -107,6 +107,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [AIGC Ultra Prompt](https://prompts.aigcultra.com/videos#latte) — Compare how Veo 3.1, Seedance 1 Pro and Wan 2.1 render the same latte art prompt, then copy it to try your own variation.
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
