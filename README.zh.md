@@ -109,6 +109,7 @@ AI视频提示词是用于指导AI模型生成高质量视频内容的文本指�
 ### 在线工具
 - [提示词优化器](https://example.com/prompt-optimizer)
 - [视频质量检测](https://example.com/quality-checker)
+- [DeCadre](https://aisflows.com/decadre/) — AI 视频参考分析工具（<=210s）：提取画面/视频/音频 AI 提示词（`Nano Banana / Seedream`、`Midjourney`、`Seedance`、`Kling`、`Wan`、`Suno`、`Seed Audio 1.5`、`ElevenLabs`）、`BXX_AI_BLOCK.zip`、Rec.709 `.cube` LUT、`LUFS/BPM` 节拍表及 `CapCut` / `DaVinci Resolve` / `Premiere` / `Final Cut` / `Remotion` / `HyperFrames` / `FFmpeg` / `Blender` 时间线（含 Remote MCP，支持邮箱验证码登录）。[CC0 示例包](https://github.com/aisflows/decadre-showcase)。*（闭源 SaaS；首次免费 1 次 Standard，按次积分无订阅。）*
 
 ### 浏览器插件
 - [AI视频助手](https://example.com/browser-extension)
