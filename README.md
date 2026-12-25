@@ -109,6 +109,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Online Tools
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
+- [DeCadre](https://aisflows.com/decadre/) — AI video reference analyzer (<=210s): extracts Image/Video/Audio AI prompts (`Nano Banana / Seedream`, `Midjourney`, `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs`), `BXX_AI_BLOCK.zip`, Rec.709 `.cube` LUT, `LUFS/BPM` beat grid, and timelines for `CapCut`, `DaVinci Resolve`, `Premiere`, `Final Cut`, `Remotion`, `HyperFrames`, `FFmpeg` & `Blender` (+ Remote MCP). [CC0 samples](https://github.com/aisflows/decadre-showcase). *(Closed-source SaaS; 1 free Standard run, one-time credits.)*
 
 ### Browser Extensions
 - [AI Video Assistant](https://example.com/browser-extension)
