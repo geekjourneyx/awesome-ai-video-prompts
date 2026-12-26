@@ -107,6 +107,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ## 🛠️ Tools & Utilities
 
 ### Online Tools
+- [AIGC Ultra Prompt](https://prompts.aigcultra.com/videos#snow-catch) — Compare how Kling 4.0, MiniMax H3 Max and Gemini Omni 1.2 Flash animate a dog catching a frisbee from the same image and prompt.
 - [Prompt Optimizer](https://example.com/prompt-optimizer)
 - [Video Quality Checker](https://example.com/quality-checker)
 
