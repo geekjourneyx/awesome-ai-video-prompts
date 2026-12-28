@@ -103,6 +103,7 @@ AI video prompts are text instructions used to guide AI models in generating hig
 ### Community Resources
 - [Discussion Forum](https://github.com/geekjourney/awesome-ai-video-prompts/discussions)
 - [Case Sharing](https://github.com/geekjourney/awesome-ai-video-prompts/issues)
+- [Awesome Higgsfield](https://github.com/reopt-ai/awesome-higgsfield) - Guides, prompts, agent skills, and open-source alternatives for the Higgsfield AI video platform
 
 ## 🛠️ Tools & Utilities
 
